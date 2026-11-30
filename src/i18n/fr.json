@@ -81,6 +81,7 @@
     "title": "Contact",
     "heading": "Prenez contact",
     "address_heading": "Adresse de l'atelier",
+    "map_cta": "Ouvrir l'emplacement de l'atelier dans Google Maps",
     "phone_heading": "Téléphone",
     "email_heading": "Email",
     "hours_heading": "Horaires d'ouverture",
@@ -95,6 +96,8 @@
   "footer": {
     "tagline": "Mobilier artisanal de Kigali, Rwanda.",
     "links_heading": "Pages",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
     "copyright": "© 2025 Sons of Damascene. Tous droits réservés."
   },
   "lang": {
@@ -142,6 +145,68 @@
     "products_desc": "Découvrez des meubles en bois artisanaux fabriqués sur mesure à Kigali, Rwanda.",
     "about_title": "À propos – Sons of Damascene",
     "craftsman_title": "Notre Artisan – Sons of Damascene",
-    "contact_title": "Contact – Sons of Damascene"
+    "contact_title": "Contact – Sons of Damascene",
+    "privacy_title": "Politique de confidentialité – Sons of Damascene",
+    "privacy_desc": "Comment Sons of Damascene protège vos coordonnées et demandes de contact.",
+    "terms_title": "Conditions générales – Sons of Damascene",
+    "terms_desc": "Conditions d'utilisation du site et de commande sur mesure chez Sons of Damascene."
+  },
+  "legal": {
+    "label": "Mentions légales",
+    "contact_title": "Des questions concernant cette politique ?",
+    "privacy": {
+      "heading": "Politique de confidentialité",
+      "updated": "Dernière mise à jour : novembre 2026",
+      "intro": "Sons of Damascene respecte votre vie privée. Cette politique explique de manière transparente quelles informations limitées nous recueillons lorsque vous visitez notre site ou contactez notre atelier à Kigali, au Rwanda, et comment nous les utilisons.",
+      "sections": [
+        {
+          "heading": "1. Informations que vous nous confiez",
+          "body": "Lorsque vous remplissez le formulaire de contact, vous nous transmettez votre nom, votre adresse e-mail ou numéro de téléphone, ainsi que votre message. Si vous nous contactez directement sur WhatsApp ou par e-mail, nous recevons les détails que vous choisissez de partager."
+        },
+        {
+          "heading": "2. Utilisation de vos données",
+          "body": "Nous utilisons vos coordonnées uniquement pour répondre à vos questions, établir des devis sur mesure, confirmer les dimensions et essences de bois, et organiser la fabrication ou la livraison. Nous ne vendons, ne louons et ne cédons jamais vos données personnelles."
+        },
+        {
+          "heading": "3. Traitement du formulaire de contact",
+          "body": "Les messages envoyés via le formulaire de contact sont acheminés de manière sécurisée par Web3Forms uniquement pour parvenir à la boîte de réception de notre atelier. Nous n'utilisons aucun traceur publicitaire ni suivi intersites."
+        },
+        {
+          "heading": "4. Stockage local et préférences de langue",
+          "body": "Notre site enregistre uniquement une clé de préférence linguistique (sod_lang) dans le stockage local de votre navigateur afin de mémoriser votre choix entre l'anglais, le kinyarwanda et le français. Aucun cookie publicitaire ou de suivi n'est déposé."
+        },
+        {
+          "heading": "5. Conservation des données et vos droits",
+          "body": "Nous conservons vos messages uniquement le temps nécessaire au suivi de votre demande, à l'exécution de votre commande ou au respect de la législation rwandaise (notamment la loi n° 058/2021 relative à la protection des données personnelles et de la vie privée). Vous pouvez nous écrire à tout moment pour consulter, rectifier ou supprimer vos coordonnées."
+        }
+      ]
+    },
+    "terms": {
+      "heading": "Conditions générales",
+      "updated": "Dernière mise à jour : novembre 2026",
+      "intro": "Bienvenue chez Sons of Damascene. En consultant ce site ou en demandant un devis pour une création artisanale à notre atelier de Kigali, vous acceptez les conditions ci-dessous.",
+      "sections": [
+        {
+          "heading": "1. Contenu du site et propriété intellectuelle",
+          "body": "Toutes les photographies de meubles, images de l'atelier, descriptions, logos et marques présentés sur ce site appartiennent à Sons of Damascene sauf mention contraire. Vous pouvez consulter et partager nos liens à titre personnel, mais toute reproduction commerciale sans accord préalable est interdite."
+        },
+        {
+          "heading": "2. Devis, tarifs et commandes sur mesure",
+          "body": "Lorsqu'un tarif est affiché, il est indiqué en francs rwandais (RWF). Les pièces sur mesure et les articles marqués 'Prix sur demande' font l'objet d'un devis personnalisé selon vos dimensions, l'essence de bois, le tissu et les finitions choisis. Un devis écrit confirme le prix exact, l'acompte et le délai convenu avant le début de la fabrication."
+        },
+        {
+          "heading": "3. Bois massif naturel et travail artisanal",
+          "body": "Chaque meuble est façonné à la main à partir de bois véritable d'origine locale. Les légères variations de veinage, de teinte ou de texture sont des caractéristiques naturelles du bois massif qui rendent chaque pièce unique et ne constituent pas un défaut."
+        },
+        {
+          "heading": "4. Délais de fabrication et livraison",
+          "body": "Les délais indiqués sur les fiches produits sont donnés à titre estimatif selon la charge de l'atelier. La date définitive, le retrait à l'atelier ou la livraison à Kigali et partout au Rwanda sont convenus lors de la confirmation de commande."
+        },
+        {
+          "heading": "5. Services tiers et droit applicable",
+          "body": "Les liens vers WhatsApp ou Google Maps vous dirigent vers des services externes soumis à leurs propres conditions et politiques de confidentialité. Les présentes conditions sont régies par les lois de la République du Rwanda."
+        }
+      ]
+    }
   }
 }

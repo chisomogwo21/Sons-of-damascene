@@ -81,6 +81,7 @@
     "title": "Contact",
     "heading": "Get in Touch",
     "address_heading": "Workshop Address",
+    "map_cta": "Open workshop location in Google Maps",
     "phone_heading": "Phone",
     "email_heading": "Email",
     "hours_heading": "Opening Hours",
@@ -95,6 +96,8 @@
   "footer": {
     "tagline": "Handcrafted furniture from Kigali, Rwanda.",
     "links_heading": "Pages",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
     "copyright": "© 2025 Sons of Damascene. All rights reserved."
   },
   "lang": {
@@ -142,6 +145,68 @@
     "products_desc": "Browse handcrafted wooden furniture made to order in Kigali, Rwanda.",
     "about_title": "About – Sons of Damascene",
     "craftsman_title": "Our Craftsman – Sons of Damascene",
-    "contact_title": "Contact – Sons of Damascene"
+    "contact_title": "Contact – Sons of Damascene",
+    "privacy_title": "Privacy Policy – Sons of Damascene",
+    "privacy_desc": "How Sons of Damascene handles contact inquiries and personal information.",
+    "terms_title": "Terms & Conditions – Sons of Damascene",
+    "terms_desc": "Terms of website use and custom handcrafted furniture orders at Sons of Damascene."
+  },
+  "legal": {
+    "label": "Legal",
+    "contact_title": "Questions about this policy?",
+    "privacy": {
+      "heading": "Privacy Policy",
+      "updated": "Last updated: November 2026",
+      "intro": "Sons of Damascene respects your privacy. This policy explains clearly what limited information we collect when you browse our website or contact our workshop in Kigali, Rwanda, and how we handle it.",
+      "sections": [
+        {
+          "heading": "1. Information you share with us",
+          "body": "When you submit the contact form, you provide your name, email address or phone number, and your message. If you contact us via WhatsApp or email directly, we receive the details and project notes you choose to send us."
+        },
+        {
+          "heading": "2. How we use your information",
+          "body": "We use your contact details solely to reply to your questions, prepare bespoke furniture quotes, confirm measurements and wood choices, and coordinate production or delivery. We never sell, rent, or trade your personal information."
+        },
+        {
+          "heading": "3. Contact form processing",
+          "body": "Messages sent through our website contact form are transmitted securely via Web3Forms solely to deliver your inquiry to our workshop inbox. We do not use third-party advertising networks or cross-site tracking."
+        },
+        {
+          "heading": "4. Browser storage & language preferences",
+          "body": "Our site stores a small preference key (sod_lang) in your browser's local storage only to remember whether you prefer English, Kinyarwanda, or French. No advertising or behavioural cookies are set by us."
+        },
+        {
+          "heading": "5. Data retention & your rights",
+          "body": "We keep inquiry records only as long as needed to handle your request, fulfill an order, or meet applicable legal requirements under Rwandan law (including Law No. 058/2021 on the Protection of Personal Data and Privacy). You may contact us anytime to request access to, correction of, or deletion of your contact details."
+        }
+      ]
+    },
+    "terms": {
+      "heading": "Terms & Conditions",
+      "updated": "Last updated: November 2026",
+      "intro": "Welcome to Sons of Damascene. By browsing this website or requesting a custom furniture quote from our Kigali workshop, you agree to the terms outlined below.",
+      "sections": [
+        {
+          "heading": "1. Website content & intellectual property",
+          "body": "All furniture photographs, workshop images, descriptions, logos, and branding displayed on this site belong to Sons of Damascene unless stated otherwise. You may browse and share links to our pages for personal or commissioning purposes, but you may not republish or use our photos commercially without permission."
+        },
+        {
+          "heading": "2. Quotes, pricing & custom orders",
+          "body": "Where a price is listed, it is shown in Rwandan Francs (RWF). Custom-made and 'Price on request' pieces are quoted individually after confirming your preferred dimensions, timber species, fabric, and finish. A written quote confirms exact pricing, deposit terms, and agreed production schedule before work begins."
+        },
+        {
+          "heading": "3. Natural solid wood & craftsmanship",
+          "body": "Every piece is handcrafted from real, locally sourced timber. Natural variations in grain pattern, colour tone, knots, and subtle texture are inherent qualities of solid wood and make each piece unique rather than constituting defects."
+        },
+        {
+          "heading": "4. Lead times & delivery",
+          "body": "Lead times displayed on product pages are indicative estimates based on workshop schedule and complexity. Final timelines, workshop pickup, or delivery within Kigali and across Rwanda are agreed directly when confirming your order."
+        },
+        {
+          "heading": "5. Third-party links & governing law",
+          "body": "Links to WhatsApp or Google Maps take you to external services governed by their own terms and privacy policies. These Terms & Conditions are governed by the laws of the Republic of Rwanda."
+        }
+      ]
+    }
   }
 }

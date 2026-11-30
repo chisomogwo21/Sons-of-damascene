@@ -14,6 +14,8 @@ import Products from './pages/Products'
 import ProductDetail from './pages/ProductDetail'
 import Craftsman from './pages/Craftsman'
 import Contact from './pages/Contact'
+import Privacy from './pages/Privacy'
+import Terms from './pages/Terms'
 
 import { fetchSiteSettings, type SiteSettings } from './lib/content'
 
@@ -34,6 +36,8 @@ function PublicLayout() {
           <Route path="/products/:slug" element={<ProductDetail />} />
           <Route path="/craftsman" element={<Craftsman />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

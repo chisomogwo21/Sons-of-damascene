@@ -150,9 +150,17 @@ export default function Footer({ instagram, facebook }: FooterProps) {
 
         {/* Bottom row: 1px divider, 24px padding above, 40px padding below */}
         <div className="mt-12 md:mt-16 pt-6 pb-10 border-t border-[#E6DFCF] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <p className="text-[13px] text-[#3B2418]/70">
-            {t('footer.copyright').replace('2025', String(year))}
-          </p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-[#3B2418]/70">
+            <p>{t('footer.copyright').replace('2025', String(year))}</p>
+            <div className="flex items-center gap-4">
+              <Link to="/privacy" className="hover:text-[#D9541E] transition-colors">
+                {t('footer.privacy')}
+              </Link>
+              <Link to="/terms" className="hover:text-[#D9541E] transition-colors">
+                {t('footer.terms')}
+              </Link>
+            </div>
+          </div>
           <LanguageSwitcher light={false} />
         </div>
       </div>

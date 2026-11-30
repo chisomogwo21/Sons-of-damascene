@@ -12,7 +12,7 @@
 /* ITF Free Font License – do NOT subset, convert or commit    */
 @font-face {
   font-family: "Bespoke Stencil";
-  src: url("/Sons-of-damascene/fonts/BespokeStencil-Bold.woff2") format("woff2");
+  src: url("/fonts/BespokeStencil-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -20,7 +20,7 @@
 
 @font-face {
   font-family: "Supreme";
-  src: url("/Sons-of-damascene/fonts/Supreme-Regular.woff2") format("woff2");
+  src: url("/fonts/Supreme-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -216,6 +216,12 @@ img {
   letter-spacing: -0.01em;
   color: var(--white);
   text-shadow: 0 1px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Kinyarwanda hero lines are slightly wider; keep 3 clean lines without climbing up the hero */
+.hero-headline--rw {
+  font-size: clamp(24px, 5.2vw, 68px);
+  line-height: 1.06;
 }
 
 .section-heading {

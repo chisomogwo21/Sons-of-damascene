@@ -39,6 +39,8 @@ const staticRoutes = [
   'products',
   'craftsman',
   'contact',
+  'privacy',
+  'terms',
 ];
 
 const dynamicRoutes = productSlugs.map((slug) => `products/${slug}`);

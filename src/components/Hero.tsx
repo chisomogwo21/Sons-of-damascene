@@ -47,7 +47,8 @@ function makeInitialSlots(count: number): PanelSlot[] {
  * a photo across visible panels. Respects prefers-reduced-motion and pauses when tab is hidden.
  */
 export default function Hero({ images = [], overlayOpacity }: HeroProps) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const isRw = i18n.language.slice(0, 2) === 'rw'
   const opacity = clampOpacity(overlayOpacity)
 
   const [panelCount, setPanelCount] = useState<number>(getPanelCount)
@@ -283,7 +284,11 @@ export default function Hero({ images = [], overlayOpacity }: HeroProps) {
 
       {/* ── Content ── */}
       <div className="relative z-20 content-max h-full flex flex-col justify-end hero-content-inner">
-        <h1 className="hero-headline font-display max-w-2xl">
+        <h1
+          className={`hero-headline font-display ${
+            isRw ? 'hero-headline--rw max-w-none' : 'max-w-2xl'
+          }`}
+        >
           {t('hero.line1')}<br />
           {t('hero.line2')}<br />
           {t('hero.line3')}

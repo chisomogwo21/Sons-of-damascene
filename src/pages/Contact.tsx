@@ -68,10 +68,16 @@ export default function Contact() {
             <div className="space-y-8">
               <InfoBlock heading={t('contact.address_heading')}>
                 <p className="text-sm text-[#5c4434]">{settings.address || 'KG 12 Ave, Kigali, Rwanda'}</p>
-                {/* Map placeholder */}
-                <div className="mt-4 bg-[#E6DFCF] h-40 flex items-center justify-center text-xs text-[#8a7060]">
-                  Map coming soon
-                </div>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                    settings.address || 'KG 12 Ave, Kigali, Rwanda'
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block mt-3 text-xs text-[#3B2418] underline underline-offset-4 hover:text-[#D9541E] transition-colors"
+                >
+                  {t('contact.map_cta')} →
+                </a>
               </InfoBlock>
 
               <InfoBlock heading={t('contact.phone_heading')}>

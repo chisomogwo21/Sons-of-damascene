@@ -82,6 +82,7 @@
     "title": "Twandikire",
     "heading": "Twandikire",
     "address_heading": "Aderesi ya Workshop",
+    "map_cta": "Fungura aho workshop iherereye kuri Google Maps",
     "phone_heading": "Telefoni",
     "email_heading": "Imeli",
     "hours_heading": "Amasaha yo Gufungura",
@@ -96,6 +97,8 @@
   "footer": {
     "tagline": "Fenituri ikozwe n'intoki i Kigali, u Rwanda.",
     "links_heading": "Ibyubahiro",
+    "privacy": "Politiki y'Ibanga",
+    "terms": "Amategeko n'Amabwiriza",
     "copyright": "© 2025 Sons of Damascene. Uburenganzira bwose burinzwe."
   },
   "lang": {
@@ -143,6 +146,68 @@
     "products_desc": "Reba fenituri y'inzuzu ikozwe ku giciro rusange i Kigali, u Rwanda.",
     "about_title": "Ibyerekeye – Sons of Damascene",
     "craftsman_title": "Umuhanga Wacu – Sons of Damascene",
-    "contact_title": "Twandikire – Sons of Damascene"
+    "contact_title": "Twandikire – Sons of Damascene",
+    "privacy_title": "Politiki y'Ibanga – Sons of Damascene",
+    "privacy_desc": "Uko Sons of Damascene irinda amakuru y'abakiriya n'ubutumwa twoherezwa.",
+    "terms_title": "Amategeko n'Amabwiriza – Sons of Damascene",
+    "terms_desc": "Amategeko agenga ikoreshwa ry'urubuga n'itumizwa ry'ibikoresho by'imbaho muri Sons of Damascene."
+  },
+  "legal": {
+    "label": "Amategeko",
+    "contact_title": "Ufite ikibazo kuri iyi politiki?",
+    "privacy": {
+      "heading": "Politiki y'Ibanga",
+      "updated": "Yahinduwe bwa nyuma: Ugushyingo 2026",
+      "intro": "Sons of Damascene yubaha ubuzima bwite bwawe. Iyi politiki isobanura mu buryo busobanutse amakuru make dukusanya iyo usuye urubuga rwacu cyangwa utwandikiye kuri workshop yacu i Kigali, mu Rwanda, n'uko tuyakoresha.",
+      "sections": [
+        {
+          "heading": "1. Amakuru uduha ku bushake",
+          "body": "Iyo wohereje ubutumwa ukoresheje ifishi yo kutwandikira, utanga izina ryawe, imeli cyangwa nimero ya telefoni, n'ubutumwa bwawe. Iyo utwandikiye kuri WhatsApp cyangwa kuri imeli, tubona amakuru n'ibisobanuro by'igikoresho uhisemo kutugezaho."
+        },
+        {
+          "heading": "2. Uko dukoresha amakuru yawe",
+          "body": "Dukoresha umwirondoro wawe gusa kugira ngo dusubize ibibazo byawe, tugutegurire igiciro cy'igikoresho wifuza, twemeze ibipimo n'ubwoko bw'igiti, no gutegura ikorwa cyangwa iyoherezwa ry'ibikoresho. Ntitugurisha kandi ntitujya duha abandi amakuru yawe."
+        },
+        {
+          "heading": "3. Iyoherezwa ry'ubutumwa ku rubuga",
+          "body": "Ubutumwa bwoherejwe binyuze ku ifishi y'urubuga bunyuzwa mu mutekano kuri Web3Forms gusa kugira ngo bugezwe mu butumwa bwa workshop yacu. Ntitukoresha ibikoresho byo kwamamaza cyangwa gukurikirana abasura urubuga ku zindi mbuga."
+        },
+        {
+          "heading": "4. Ububiko bwa mushakisha n'ururimi",
+          "body": "Urubuga rwacu rubika gusa ihitamo ryawe ry'ururimi (sod_lang) muri mushakisha yawe kugira ngo rwibuke niba wahisemo Icyongereza, Ikinyarwanda cyangwa Igifaransa. Nta ma-cookies yo kwamamaza ashyirwaho natwe."
+        },
+        {
+          "heading": "5. Kubika amakuru n'uburenganzira bwawe",
+          "body": "Tubika amakuru y'ubutumwa igihe gikenewe gusa kugira ngo dusubize ubusabe bwawe, turangize ikorwa ry'igikoresho cyangwa twubahirize amategeko y'u Rwanda (harimo Itegeko No. 058/2021 ryerekeye kurinda amakuru bwite n'ubuzima bwite). Ushobora kutwandikira igihe icyo ari cyo cyose usaba kureba, gukosora cyangwa gusiba amakuru yawe."
+        }
+      ]
+    },
+    "terms": {
+      "heading": "Amategeko n'Amabwiriza",
+      "updated": "Yahinduwe bwa nyuma: Ugushyingo 2026",
+      "intro": "Ikaze kuri Sons of Damascene. Iyo usuye uru rubuga cyangwa usabye igiciro cy'igikoresho gikorwa mu ntoki na workshop yacu y'i Kigali, wemera amategeko n'amabwiriza bikurikira.",
+      "sections": [
+        {
+          "heading": "1. Ibiri ku rubuga n'uburenganzira bw'umutungo",
+          "body": "Amafoto yose y'ibikoresho, aya workshop, ibisobanuro, ikirangantego n'izina rya Sons of Damascene ni umutungo wacu keretse aho bisobanuwe ukundi. Ushobora gusangiza abandi urubuga cyangwa kurusura wifuza gukoresha ibikoresho, ariko ntiwemerewe kongera gukoresha amafoto yacu mu bucuruzi utabiherewe uburenganzira."
+        },
+        {
+          "heading": "2. Ibiciro n'ibikoresho bikorwa ku cyifuzo",
+          "body": "Aho igiciro kigaragara, kiri mu mafaranga y'u Rwanda (RWF). Ibikoresho bikorwa ku cyifuzo cyangwa byanditseho 'Igiciro rusange' bitangirwa ibiciro nyuma yo kwemeranya ku bipimo, ubwoko bw'igiti, igitambaro n'uburyo bwo gusiga. Inyandiko y'igiciro yemeza neza amafaranga, avansi n'igihe cyo kurangiza mbere y'uko akazi gatangira."
+        },
+        {
+          "heading": "3. Imbaho z'umwimerere n'ubuhanga bw'intoki",
+          "body": "Buri gikoresho gikorwa n'intoki mu mbaho z'umwimerere ziboneka mu Rwanda. Itandukaniro rito ry'imirongo y'igiti n'amabara ni umwihariko karemano w'igiti cy'ukuri utuma buri gikoresho kiba umwihariko, ntabwo ari ikibazo ku bwiza bwacyo."
+        },
+        {
+          "heading": "4. Igihe cyo gukora n'iyoherezwa",
+          "body": "Igihe cyo gukora kigaragara ku mapaji y'ibikoresho ni ikigereranyo gishingiye ku mirimo ihari. Igihe nyacyo, gufata igikoresho kuri workshop cyangwa kukigeza i Kigali n'ahandi mu Rwanda byemeranywaho igihe cyo kwemeza ikorwa."
+        },
+        {
+          "heading": "5. Imiyoboro yo hanze n'amategeko agenga",
+          "body": "Imiyoboro ya WhatsApp cyangwa Google Maps ikujyana kuri serivisi z'abandi zifite amategeko n'amabwiriza yazo yihariye. Aya Mategeko n'Amabwiriza agengwa n'amategeko ya Repubulika y'u Rwanda."
+        }
+      ]
+    }
   }
 }

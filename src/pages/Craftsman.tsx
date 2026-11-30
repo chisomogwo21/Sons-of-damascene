@@ -37,22 +37,7 @@ export default function Craftsman() {
       <div className="pt-[112px] md:pt-[128px]">
         {/* Hero intro */}
         <section className="section-gap border-b border-[#E6DFCF]">
-          <div className="content-max grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
-            {/* Portrait */}
-            <div className="relative overflow-hidden aspect-[3/4] max-w-sm mx-auto md:mx-0">
-              {settings.craftsman_portrait_url ? (
-                <img
-                  src={settings.craftsman_portrait_url}
-                  alt={settings.craftsman_portrait_alt || t('craftsman.heading')}
-                  loading="lazy"
-                  width={600}
-                  height={800}
-                  className="w-full h-full object-cover"
-                />
-              ) : (
-                <Placeholder label="Portrait" />
-              )}
-            </div>
+          <div className="content-max max-w-2xl">
             <div>
               <p className="text-xs text-[#8a7060] uppercase tracking-widest mb-3">
                 {t('craftsman.title')}
