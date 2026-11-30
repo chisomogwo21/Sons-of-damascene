@@ -77,7 +77,7 @@ export const settings: SiteSettings = {
   craftsman_portrait_alt: '',
   craftsman_process_url: 'images/site/craftsman-workshop.webp',
   craftsman_process_alt: 'Sons of Damascene woodworking workshop bench and tool shelves',
-  about_process_1_url: 'images/products/serving-tray/1.webp',
+  about_process_1_url: 'images/products/serving-tray/image.png',
   about_process_1_alt: 'A handled wooden serving tray from our workshop',
   about_process_2_url: 'images/site/about-process-2.webp',
   about_process_2_alt: 'Carving chisels on a workbench',
