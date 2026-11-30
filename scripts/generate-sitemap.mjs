@@ -70,3 +70,4 @@ ${urls}
 const outPath = path.join(rootDir, 'public', 'sitemap.xml')
 fs.writeFileSync(outPath, xml, 'utf8')
 console.log(`[generate-sitemap] Written ${allRoutes.length} URLs to public/sitemap.xml`)
+

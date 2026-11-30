@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Update this URL after switching to your custom domain
-Sitemap: https://chisomogwo21.github.io/Sons-of-damascene/sitemap.xml
+Sitemap: https://www.sonsofdamascene.com/sitemap.xml
