@@ -17,7 +17,7 @@ export default function Terms() {
 
   return (
     <>
-      <SEO title={t('seo.terms_title')} description={t('seo.terms_desc')} />
+      <SEO title={t('seo.terms_title')} description={t('seo.terms_desc')} canonical="/terms" />
       <div className="pt-[112px] md:pt-[128px]">
         <section className="section-gap">
           <div className="content-max max-w-3xl">

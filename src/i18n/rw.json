@@ -1,5 +1,5 @@
-{
-  "_NOTE": "⚠️ These translations are best-effort and MUST be reviewed by a native Kinyarwanda speaker before launch.",
+﻿{
+  "_NOTE": "âš ï¸ These translations are best-effort and MUST be reviewed by a native Kinyarwanda speaker before launch.",
   "nav": {
     "about": "Ibyerekeye",
     "products": "Ibicuruzwa",
@@ -15,12 +15,12 @@
   },
   "home": {
     "intro_heading": "Fenituri Ivuka mu Gukora n'Ubunyangamugayo",
-    "intro_body1": "Sons of Damascene ni ateliye yo mu muryango i Kigali, u Rwanda. Dutekereza kandi twubaka ibitanda, ameza, intebe, ibibyoroshye n'ibintu byihariye—buri kimwe kikorwa n'inzuzu zivuye mu Rwanda kandi zikarangiwa n'intoki.",
+    "intro_body1": "Sons of Damascene ni ateliye yo mu muryango i Kigali, u Rwanda. Dutekereza kandi twubaka ibitanda, ameza, intebe, ibibyoroshye n'ibintu byihariyeâ€”buri kimwe kikorwa n'inzuzu zivuye mu Rwanda kandi zikarangiwa n'intoki.",
     "intro_body2": "Buri kintu gitangira n'ikiganiro. Tubwire ivyo ushaka, kandi tuzakigerageza.",
     "categories_heading": "Reba Inzitanye",
     "collage_materials_heading": "Inzuzu z'u Rwanda, Imico y'Amahera",
     "collage_section_heading": "Biva mu ruganda rwacu",
-    "collage_materials_body": "Dukora n'inzuzu zivuye mu mashyamba y'u Rwanda—mahogany, eucalyptus, pine na rosewood—zahiswe kubera imigozi, ukuramara n'ubushyuhe.",
+    "collage_materials_body": "Dukora n'inzuzu zivuye mu mashyamba y'u Rwandaâ€”mahogany, eucalyptus, pine na rosewoodâ€”zahiswe kubera imigozi, ukuramara n'ubushyuhe.",
     "collage_cta_heading": "Ufite Icyo Wishakiye?",
     "collage_cta_body": "Reba urutonde rwacu kugira ngo ubone ibyiyumvo, hanyuma utugemurire kuri WhatsApp kugira ngo utangire igiporisi cyawe.",
     "collage_cta_link": "Reba Ibicuruzwa",
@@ -55,7 +55,7 @@
     "approach_heading": "Uburyo Bushingiye ku Gukora Buhoro Buhoro",
     "approach_body": "Fenituri nziza ntishobora gukorwa vuba. Umukora wacu ahitamo ishati buri kimwe ku buryo bwawe, asuzuma imigozi n'ubukomere mbere y'uko akorwa. Inzego ni akazi kazaboneka neza imyaka myinshi.",
     "tools_heading": "Ibikoresho n'Ibikoresho",
-    "tools_body": "Imbago, inzato, indashyikirwa na chisel bikorana n'ibikoresho by'ibikorwa by'ubu. Ihuriro ritanga kurangwa no gufatirwa. Turangira amavuta n'inzuki z'umwaka—nta plastike, nta isinthetic.",
+    "tools_body": "Imbago, inzato, indashyikirwa na chisel bikorana n'ibikoresho by'ibikorwa by'ubu. Ihuriro ritanga kurangwa no gufatirwa. Turangira amavuta n'inzuki z'umwakaâ€”nta plastike, nta isinthetic.",
     "link": "Reba urutonde"
   },
   "products": {
@@ -65,7 +65,7 @@
     "empty": "Ibintu bishya bizaza vuba.",
     "price_request": "Igiciro rusange",
     "sample_price": "Igiciro cy'ingero",
-    "loading": "Gushakisha ibicuruzwa…"
+    "loading": "Gushakisha ibicuruzwaâ€¦"
   },
   "product": {
     "category": "Icyiciro",
@@ -99,7 +99,7 @@
     "links_heading": "Ibyubahiro",
     "privacy": "Politiki y'Ibanga",
     "terms": "Amategeko n'Amabwiriza",
-    "copyright": "© 2025 Sons of Damascene. Uburenganzira bwose burinzwe."
+    "copyright": "Â© 2025 Sons of Damascene. Uburenganzira bwose burinzwe."
   },
   "lang": {
     "en": "Icyongereza",
@@ -127,7 +127,7 @@
     "unpublish": "Subira inyuma",
     "feature": "Shyira imbere",
     "unfeature": "Kuraho gushyira imbere",
-    "search": "Shakisha…",
+    "search": "Shakishaâ€¦",
     "upload_images": "Shyira amafoto",
     "cover": "Ifoto Nkuru",
     "set_cover": "Shyira nk'ifoto nkuru",
@@ -140,17 +140,20 @@
     "photo": "Ifoto izaza vuba"
   },
   "seo": {
-    "home_title": "Sons of Damascene – Fenituri Ikozwe n'Intoki i Kigali, u Rwanda",
+    "home_title": "Sons of Damascene â€“ Fenituri Ikozwe n'Intoki i Kigali, u Rwanda",
     "home_desc": "Ibitanda, ameza, intebe n'ibibyoroshye bikorwa ku giciro rusange i Kigali, u Rwanda.",
-    "products_title": "Ibicuruzwa – Sons of Damascene",
+    "products_title": "Ibicuruzwa â€“ Sons of Damascene",
     "products_desc": "Reba fenituri y'inzuzu ikozwe ku giciro rusange i Kigali, u Rwanda.",
-    "about_title": "Ibyerekeye – Sons of Damascene",
-    "craftsman_title": "Umuhanga Wacu – Sons of Damascene",
-    "contact_title": "Twandikire – Sons of Damascene",
-    "privacy_title": "Politiki y'Ibanga – Sons of Damascene",
+    "about_title": "Ibyerekeye â€“ Sons of Damascene",
+    "craftsman_title": "Umuhanga Wacu â€“ Sons of Damascene",
+    "contact_title": "Twandikire â€“ Sons of Damascene",
+    "privacy_title": "Politiki y'Ibanga â€“ Sons of Damascene",
     "privacy_desc": "Uko Sons of Damascene irinda amakuru y'abakiriya n'ubutumwa twoherezwa.",
-    "terms_title": "Amategeko n'Amabwiriza – Sons of Damascene",
-    "terms_desc": "Amategeko agenga ikoreshwa ry'urubuga n'itumizwa ry'ibikoresho by'imbaho muri Sons of Damascene."
+    "terms_title": "Amategeko n'Amabwiriza â€“ Sons of Damascene",
+    "terms_desc": "Amategeko agenga ikoreshwa ry'urubuga n'itumizwa ry'ibikoresho by'imbaho muri Sons of Damascene.",
+    "about_desc": "Sons of Damascene yashinzwe i Kigali kugirango itange imyenda y’igiti ikoze n’intoki mu Rwanda. Buri kintu gikorwa kuramara.",
+    "craftsman_desc": "Menya umuhanzi wo muri Sons of Damascene — imyaka 15+ yo gukora igiti n’intoki i Kigali, Rwanda.",
+    "contact_desc": "Wasiliana na Sons of Damascene kugirango ubaze imyenda ikorwa, ibiciro cyangwa itorwa i Kigali, Rwanda."
   },
   "legal": {
     "label": "Amategeko",

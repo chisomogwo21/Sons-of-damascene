@@ -1,6 +1,6 @@
-{
+﻿{
   "nav": {
-    "about": "À propos",
+    "about": "Ã€ propos",
     "products": "Produits",
     "craftsman": "Notre Artisan",
     "contact": "Contact",
@@ -8,73 +8,73 @@
     "close": "Fermer le menu"
   },
   "hero": {
-    "line1": "Fabriqué à la main",
-    "line2": "à Kigali,",
+    "line1": "FabriquÃ© Ã  la main",
+    "line2": "Ã  Kigali,",
     "line3": "Fait pour durer."
   },
   "home": {
-    "intro_heading": "Un mobilier né de la patience et du savoir-faire",
-    "intro_body1": "Sons of Damascene est un atelier familial à Kigali, au Rwanda. Nous concevons et fabriquons des lits, tables, chaises, espaces de rangement et pièces uniques—chacun réalisé avec du bois local et fini à la main.",
-    "intro_body2": "Chaque pièce commence par une conversation. Dites-nous ce que vous avez en tête, et nous le réaliserons.",
-    "categories_heading": "Parcourir par catégorie",
-    "collage_materials_heading": "Bois local, caractère durable",
+    "intro_heading": "Un mobilier nÃ© de la patience et du savoir-faire",
+    "intro_body1": "Sons of Damascene est un atelier familial Ã  Kigali, au Rwanda. Nous concevons et fabriquons des lits, tables, chaises, espaces de rangement et piÃ¨ces uniquesâ€”chacun rÃ©alisÃ© avec du bois local et fini Ã  la main.",
+    "intro_body2": "Chaque piÃ¨ce commence par une conversation. Dites-nous ce que vous avez en tÃªte, et nous le rÃ©aliserons.",
+    "categories_heading": "Parcourir par catÃ©gorie",
+    "collage_materials_heading": "Bois local, caractÃ¨re durable",
     "collage_section_heading": "De notre atelier",
-    "collage_materials_body": "Nous travaillons avec du bois récolté de manière durable dans les forêts rwandaises—acajou, eucalyptus, pin et bois de rose—choisis pour leur grain, leur durabilité et leur chaleur. Pas de placages. Pas de raccourcis.",
-    "collage_cta_heading": "Vous avez une pièce en tête ?",
-    "collage_cta_body": "Parcourez notre collection pour vous inspirer, puis contactez-nous sur WhatsApp pour démarrer votre commande sur mesure.",
+    "collage_materials_body": "Nous travaillons avec du bois rÃ©coltÃ© de maniÃ¨re durable dans les forÃªts rwandaisesâ€”acajou, eucalyptus, pin et bois de roseâ€”choisis pour leur grain, leur durabilitÃ© et leur chaleur. Pas de placages. Pas de raccourcis.",
+    "collage_cta_heading": "Vous avez une piÃ¨ce en tÃªte ?",
+    "collage_cta_body": "Parcourez notre collection pour vous inspirer, puis contactez-nous sur WhatsApp pour dÃ©marrer votre commande sur mesure.",
     "collage_cta_link": "Explorer les produits",
     "collage_process_heading": "Notre Processus",
-    "collage_process_body": "Concevoir. Fabriquer. Finir. Livrer. Chaque étape est gérée dans notre atelier de Kigali par les mêmes mains qui ont façonné le bois. Nous vous tenons informé de la première esquisse à la livraison finale.",
+    "collage_process_body": "Concevoir. Fabriquer. Finir. Livrer. Chaque Ã©tape est gÃ©rÃ©e dans notre atelier de Kigali par les mÃªmes mains qui ont faÃ§onnÃ© le bois. Nous vous tenons informÃ© de la premiÃ¨re esquisse Ã  la livraison finale.",
     "testimonials_heading": "Ce que disent nos clients",
-    "testimonials_pause": "Mettre en pause les témoignages",
-    "testimonials_play": "Lire les témoignages",
-    "banner_headline": "L'équilibre parfait entre savoir-faire et confort"
+    "testimonials_pause": "Mettre en pause les tÃ©moignages",
+    "testimonials_play": "Lire les tÃ©moignages",
+    "banner_headline": "L'Ã©quilibre parfait entre savoir-faire et confort"
   },
   "about": {
-    "title": "À propos de Sons of Damascene",
+    "title": "Ã€ propos de Sons of Damascene",
     "heading": "Un atelier construit sur la patience",
-    "body1": "Sons of Damascene a été fondé à Kigali avec un seul objectif : fabriquer des meubles qui durent une vie. Nos artisans ont appris leur métier après des années de pratique, étudiant le grain, les assemblages et les finitions jusqu'à pouvoir produire un travail qui raconte une histoire.",
-    "body2": "Nous croyons qu'un bon meuble ne crie pas. Il se pose tranquillement dans une pièce et gagne en beauté avec l'âge. Nous construisons selon ce standard, pièce par pièce.",
+    "body1": "Sons of Damascene a Ã©tÃ© fondÃ© Ã  Kigali avec un seul objectif : fabriquer des meubles qui durent une vie. Nos artisans ont appris leur mÃ©tier aprÃ¨s des annÃ©es de pratique, Ã©tudiant le grain, les assemblages et les finitions jusqu'Ã  pouvoir produire un travail qui raconte une histoire.",
+    "body2": "Nous croyons qu'un bon meuble ne crie pas. Il se pose tranquillement dans une piÃ¨ce et gagne en beautÃ© avec l'Ã¢ge. Nous construisons selon ce standard, piÃ¨ce par piÃ¨ce.",
     "values_heading": "Ce pour quoi nous nous battons",
     "value_craft": "Savoir-faire",
-    "value_craft_body": "Chaque assemblage est taillé à la main. Chaque surface est finie à la main. Nous ne nous précipitons pas.",
-    "value_durability": "Durabilité",
-    "value_durability_body": "Nous utilisons du bois qui survivra aux tendances et aux modes. Nos meubles sont faits pour être transmis.",
+    "value_craft_body": "Chaque assemblage est taillÃ© Ã  la main. Chaque surface est finie Ã  la main. Nous ne nous prÃ©cipitons pas.",
+    "value_durability": "DurabilitÃ©",
+    "value_durability_body": "Nous utilisons du bois qui survivra aux tendances et aux modes. Nos meubles sont faits pour Ãªtre transmis.",
     "value_local": "Bois local",
-    "value_local_body": "Nous nous approvisionnons de manière responsable dans les forêts rwandaises et auprès de fournisseurs certifiés, soutenant l'écosystème local.",
-    "process_heading": "Notre façon de travailler",
-    "closing": "Prêt à trouver votre pièce ?",
+    "value_local_body": "Nous nous approvisionnons de maniÃ¨re responsable dans les forÃªts rwandaises et auprÃ¨s de fournisseurs certifiÃ©s, soutenant l'Ã©cosystÃ¨me local.",
+    "process_heading": "Notre faÃ§on de travailler",
+    "closing": "PrÃªt Ã  trouver votre piÃ¨ce ?",
     "closing_cta": "Parcourir la collection"
   },
   "craftsman": {
     "title": "Notre Artisan",
-    "heading": "Rencontrez le créateur",
-    "intro": "Les mains derrière Sons of Damascene façonnent le bois depuis plus de quinze ans. Né à Kigali, formé par apprentissage et pratique, notre artisan principal apporte une dévotion tranquille à chaque pièce qui quitte l'atelier.",
-    "experience": "Plus de 15 ans d'expérience",
-    "approach_heading": "Une approche enracinée dans la patience",
-    "approach_body": "Un bon meuble ne peut pas être précipité. Notre artisan sélectionne personnellement chaque planche, vérifiant le grain et l'humidité avant qu'une seule coupe soit faite. Le résultat est un travail qui sera encore beau dans des décennies.",
-    "tools_heading": "Outils et matériaux",
-    "tools_body": "Rabots, ciseaux, scies à mortaise et couteaux à tirer côtoient des outils de menuiserie modernes. La combinaison nous donne à la fois précision et caractère. Nous finissons avec des huiles et cires naturelles—rien de plastique, rien de synthétique.",
+    "heading": "Rencontrez le crÃ©ateur",
+    "intro": "Les mains derriÃ¨re Sons of Damascene faÃ§onnent le bois depuis plus de quinze ans. NÃ© Ã  Kigali, formÃ© par apprentissage et pratique, notre artisan principal apporte une dÃ©votion tranquille Ã  chaque piÃ¨ce qui quitte l'atelier.",
+    "experience": "Plus de 15 ans d'expÃ©rience",
+    "approach_heading": "Une approche enracinÃ©e dans la patience",
+    "approach_body": "Un bon meuble ne peut pas Ãªtre prÃ©cipitÃ©. Notre artisan sÃ©lectionne personnellement chaque planche, vÃ©rifiant le grain et l'humiditÃ© avant qu'une seule coupe soit faite. Le rÃ©sultat est un travail qui sera encore beau dans des dÃ©cennies.",
+    "tools_heading": "Outils et matÃ©riaux",
+    "tools_body": "Rabots, ciseaux, scies Ã  mortaise et couteaux Ã  tirer cÃ´toient des outils de menuiserie modernes. La combinaison nous donne Ã  la fois prÃ©cision et caractÃ¨re. Nous finissons avec des huiles et cires naturellesâ€”rien de plastique, rien de synthÃ©tique.",
     "link": "Voir la collection"
   },
   "products": {
     "title": "Produits",
     "heading": "Notre Collection",
     "filter_all": "Tous",
-    "empty": "De nouvelles pièces arrivent bientôt.",
+    "empty": "De nouvelles piÃ¨ces arrivent bientÃ´t.",
     "price_request": "Prix sur demande",
     "sample_price": "Prix indicatif",
-    "loading": "Chargement des produits…"
+    "loading": "Chargement des produitsâ€¦"
   },
   "product": {
-    "category": "Catégorie",
+    "category": "CatÃ©gorie",
     "wood_type": "Type de bois",
     "dimensions": "Dimensions",
-    "lead_time": "Délai de fabrication",
+    "lead_time": "DÃ©lai de fabrication",
     "whatsapp_btn": "Demander sur WhatsApp",
-    "related": "Vous aimerez peut-être aussi",
+    "related": "Vous aimerez peut-Ãªtre aussi",
     "price_request": "Prix sur demande",
-    "gallery_prev": "Image précédente",
+    "gallery_prev": "Image prÃ©cÃ©dente",
     "gallery_next": "Image suivante"
   },
   "contact": {
@@ -82,129 +82,132 @@
     "heading": "Prenez contact",
     "address_heading": "Adresse de l'atelier",
     "map_cta": "Ouvrir l'emplacement de l'atelier dans Google Maps",
-    "phone_heading": "Téléphone",
+    "phone_heading": "TÃ©lÃ©phone",
     "email_heading": "Email",
     "hours_heading": "Horaires d'ouverture",
     "form_heading": "Envoyer un message",
     "name": "Votre nom",
-    "contact_field": "Email ou numéro de téléphone",
+    "contact_field": "Email ou numÃ©ro de tÃ©lÃ©phone",
     "message": "Votre message",
     "submit": "Envoyer le message",
-    "success": "Merci ! Nous vous répondrons bientôt.",
-    "error": "Quelque chose s'est mal passé. Veuillez réessayer."
+    "success": "Merci ! Nous vous rÃ©pondrons bientÃ´t.",
+    "error": "Quelque chose s'est mal passÃ©. Veuillez rÃ©essayer."
   },
   "footer": {
     "tagline": "Mobilier artisanal de Kigali, Rwanda.",
     "links_heading": "Pages",
-    "privacy": "Politique de confidentialité",
-    "terms": "Conditions générales",
-    "copyright": "© 2025 Sons of Damascene. Tous droits réservés."
+    "privacy": "Politique de confidentialitÃ©",
+    "terms": "Conditions gÃ©nÃ©rales",
+    "copyright": "Â© 2025 Sons of Damascene. Tous droits rÃ©servÃ©s."
   },
   "lang": {
     "en": "Anglais",
     "rw": "Kinyarwanda",
-    "fr": "Français",
-    "changed": "Langue changée en {{lang}}"
+    "fr": "FranÃ§ais",
+    "changed": "Langue changÃ©e en {{lang}}"
   },
   "admin": {
     "login_heading": "Connexion administrateur",
     "email": "Adresse email",
     "password": "Mot de passe",
     "sign_in": "Se connecter",
-    "sign_out": "Se déconnecter",
+    "sign_out": "Se dÃ©connecter",
     "dashboard": "Tableau de bord",
     "products": "Produits",
-    "testimonials": "Témoignages",
-    "settings": "Paramètres",
+    "testimonials": "TÃ©moignages",
+    "settings": "ParamÃ¨tres",
     "add_product": "Ajouter un produit",
     "edit_product": "Modifier le produit",
-    "delete_confirm": "Êtes-vous sûr de vouloir supprimer ceci ? Cette action est irréversible.",
+    "delete_confirm": "ÃŠtes-vous sÃ»r de vouloir supprimer ceci ? Cette action est irrÃ©versible.",
     "save": "Enregistrer",
     "cancel": "Annuler",
     "delete": "Supprimer",
     "publish": "Publier",
-    "unpublish": "Dépublier",
+    "unpublish": "DÃ©publier",
     "feature": "Mettre en vedette",
     "unfeature": "Retirer de la vedette",
-    "search": "Rechercher…",
-    "upload_images": "Télécharger des images",
+    "search": "Rechercherâ€¦",
+    "upload_images": "TÃ©lÃ©charger des images",
     "cover": "Couverture",
-    "set_cover": "Définir comme couverture",
+    "set_cover": "DÃ©finir comme couverture",
     "enquiries": "Demandes",
     "no_enquiries": "Aucune demande pour l'instant.",
-    "saved": "Enregistré.",
-    "error": "Quelque chose s'est mal passé."
+    "saved": "EnregistrÃ©.",
+    "error": "Quelque chose s'est mal passÃ©."
   },
   "placeholder": {
-    "photo": "Photo à venir"
+    "photo": "Photo Ã  venir"
   },
   "seo": {
-    "home_title": "Sons of Damascene – Mobilier artisanal à Kigali, Rwanda",
-    "home_desc": "Lits, tables, chaises et rangements sur mesure fabriqués à Kigali, Rwanda. Parcourez notre collection et renseignez-vous sur WhatsApp.",
-    "products_title": "Produits – Sons of Damascene",
-    "products_desc": "Découvrez des meubles en bois artisanaux fabriqués sur mesure à Kigali, Rwanda.",
-    "about_title": "À propos – Sons of Damascene",
-    "craftsman_title": "Notre Artisan – Sons of Damascene",
-    "contact_title": "Contact – Sons of Damascene",
-    "privacy_title": "Politique de confidentialité – Sons of Damascene",
-    "privacy_desc": "Comment Sons of Damascene protège vos coordonnées et demandes de contact.",
-    "terms_title": "Conditions générales – Sons of Damascene",
-    "terms_desc": "Conditions d'utilisation du site et de commande sur mesure chez Sons of Damascene."
+    "home_title": "Sons of Damascene â€“ Mobilier artisanal Ã  Kigali, Rwanda",
+    "home_desc": "Lits, tables, chaises et rangements sur mesure fabriquÃ©s Ã  Kigali, Rwanda. Parcourez notre collection et renseignez-vous sur WhatsApp.",
+    "products_title": "Produits â€“ Sons of Damascene",
+    "products_desc": "DÃ©couvrez des meubles en bois artisanaux fabriquÃ©s sur mesure Ã  Kigali, Rwanda.",
+    "about_title": "Ã€ propos â€“ Sons of Damascene",
+    "craftsman_title": "Notre Artisan â€“ Sons of Damascene",
+    "contact_title": "Contact â€“ Sons of Damascene",
+    "privacy_title": "Politique de confidentialitÃ© â€“ Sons of Damascene",
+    "privacy_desc": "Comment Sons of Damascene protÃ¨ge vos coordonnÃ©es et demandes de contact.",
+    "terms_title": "Conditions gÃ©nÃ©rales â€“ Sons of Damascene",
+    "terms_desc": "Conditions d'utilisation du site et de commande sur mesure chez Sons of Damascene.",
+    "about_desc": "Sons of Damascene a été fondé à Kigali pour apporter du mobilier en bois artisanal de qualité au Rwanda. Chaque pièce est conçue pour durer.",
+    "craftsman_desc": "Découvrez l’artisan derrière Sons of Damascene — plus de 15 ans à façonner le bois à la main à Kigali, Rwanda.",
+    "contact_desc": "Contactez Sons of Damascene pour vous renseigner sur le mobilier sur mesure, les prix ou la livraison à Kigali, Rwanda."
   },
   "legal": {
-    "label": "Mentions légales",
+    "label": "Mentions lÃ©gales",
     "contact_title": "Des questions concernant cette politique ?",
     "privacy": {
-      "heading": "Politique de confidentialité",
-      "updated": "Dernière mise à jour : novembre 2026",
-      "intro": "Sons of Damascene respecte votre vie privée. Cette politique explique de manière transparente quelles informations limitées nous recueillons lorsque vous visitez notre site ou contactez notre atelier à Kigali, au Rwanda, et comment nous les utilisons.",
+      "heading": "Politique de confidentialitÃ©",
+      "updated": "DerniÃ¨re mise Ã  jour : novembre 2026",
+      "intro": "Sons of Damascene respecte votre vie privÃ©e. Cette politique explique de maniÃ¨re transparente quelles informations limitÃ©es nous recueillons lorsque vous visitez notre site ou contactez notre atelier Ã  Kigali, au Rwanda, et comment nous les utilisons.",
       "sections": [
         {
           "heading": "1. Informations que vous nous confiez",
-          "body": "Lorsque vous remplissez le formulaire de contact, vous nous transmettez votre nom, votre adresse e-mail ou numéro de téléphone, ainsi que votre message. Si vous nous contactez directement sur WhatsApp ou par e-mail, nous recevons les détails que vous choisissez de partager."
+          "body": "Lorsque vous remplissez le formulaire de contact, vous nous transmettez votre nom, votre adresse e-mail ou numÃ©ro de tÃ©lÃ©phone, ainsi que votre message. Si vous nous contactez directement sur WhatsApp ou par e-mail, nous recevons les dÃ©tails que vous choisissez de partager."
         },
         {
-          "heading": "2. Utilisation de vos données",
-          "body": "Nous utilisons vos coordonnées uniquement pour répondre à vos questions, établir des devis sur mesure, confirmer les dimensions et essences de bois, et organiser la fabrication ou la livraison. Nous ne vendons, ne louons et ne cédons jamais vos données personnelles."
+          "heading": "2. Utilisation de vos donnÃ©es",
+          "body": "Nous utilisons vos coordonnÃ©es uniquement pour rÃ©pondre Ã  vos questions, Ã©tablir des devis sur mesure, confirmer les dimensions et essences de bois, et organiser la fabrication ou la livraison. Nous ne vendons, ne louons et ne cÃ©dons jamais vos donnÃ©es personnelles."
         },
         {
           "heading": "3. Traitement du formulaire de contact",
-          "body": "Les messages envoyés via le formulaire de contact sont acheminés de manière sécurisée par Web3Forms uniquement pour parvenir à la boîte de réception de notre atelier. Nous n'utilisons aucun traceur publicitaire ni suivi intersites."
+          "body": "Les messages envoyÃ©s via le formulaire de contact sont acheminÃ©s de maniÃ¨re sÃ©curisÃ©e par Web3Forms uniquement pour parvenir Ã  la boÃ®te de rÃ©ception de notre atelier. Nous n'utilisons aucun traceur publicitaire ni suivi intersites."
         },
         {
-          "heading": "4. Stockage local et préférences de langue",
-          "body": "Notre site enregistre uniquement une clé de préférence linguistique (sod_lang) dans le stockage local de votre navigateur afin de mémoriser votre choix entre l'anglais, le kinyarwanda et le français. Aucun cookie publicitaire ou de suivi n'est déposé."
+          "heading": "4. Stockage local et prÃ©fÃ©rences de langue",
+          "body": "Notre site enregistre uniquement une clÃ© de prÃ©fÃ©rence linguistique (sod_lang) dans le stockage local de votre navigateur afin de mÃ©moriser votre choix entre l'anglais, le kinyarwanda et le franÃ§ais. Aucun cookie publicitaire ou de suivi n'est dÃ©posÃ©."
         },
         {
-          "heading": "5. Conservation des données et vos droits",
-          "body": "Nous conservons vos messages uniquement le temps nécessaire au suivi de votre demande, à l'exécution de votre commande ou au respect de la législation rwandaise (notamment la loi n° 058/2021 relative à la protection des données personnelles et de la vie privée). Vous pouvez nous écrire à tout moment pour consulter, rectifier ou supprimer vos coordonnées."
+          "heading": "5. Conservation des donnÃ©es et vos droits",
+          "body": "Nous conservons vos messages uniquement le temps nÃ©cessaire au suivi de votre demande, Ã  l'exÃ©cution de votre commande ou au respect de la lÃ©gislation rwandaise (notamment la loi nÂ° 058/2021 relative Ã  la protection des donnÃ©es personnelles et de la vie privÃ©e). Vous pouvez nous Ã©crire Ã  tout moment pour consulter, rectifier ou supprimer vos coordonnÃ©es."
         }
       ]
     },
     "terms": {
-      "heading": "Conditions générales",
-      "updated": "Dernière mise à jour : novembre 2026",
-      "intro": "Bienvenue chez Sons of Damascene. En consultant ce site ou en demandant un devis pour une création artisanale à notre atelier de Kigali, vous acceptez les conditions ci-dessous.",
+      "heading": "Conditions gÃ©nÃ©rales",
+      "updated": "DerniÃ¨re mise Ã  jour : novembre 2026",
+      "intro": "Bienvenue chez Sons of Damascene. En consultant ce site ou en demandant un devis pour une crÃ©ation artisanale Ã  notre atelier de Kigali, vous acceptez les conditions ci-dessous.",
       "sections": [
         {
-          "heading": "1. Contenu du site et propriété intellectuelle",
-          "body": "Toutes les photographies de meubles, images de l'atelier, descriptions, logos et marques présentés sur ce site appartiennent à Sons of Damascene sauf mention contraire. Vous pouvez consulter et partager nos liens à titre personnel, mais toute reproduction commerciale sans accord préalable est interdite."
+          "heading": "1. Contenu du site et propriÃ©tÃ© intellectuelle",
+          "body": "Toutes les photographies de meubles, images de l'atelier, descriptions, logos et marques prÃ©sentÃ©s sur ce site appartiennent Ã  Sons of Damascene sauf mention contraire. Vous pouvez consulter et partager nos liens Ã  titre personnel, mais toute reproduction commerciale sans accord prÃ©alable est interdite."
         },
         {
           "heading": "2. Devis, tarifs et commandes sur mesure",
-          "body": "Lorsqu'un tarif est affiché, il est indiqué en francs rwandais (RWF). Les pièces sur mesure et les articles marqués 'Prix sur demande' font l'objet d'un devis personnalisé selon vos dimensions, l'essence de bois, le tissu et les finitions choisis. Un devis écrit confirme le prix exact, l'acompte et le délai convenu avant le début de la fabrication."
+          "body": "Lorsqu'un tarif est affichÃ©, il est indiquÃ© en francs rwandais (RWF). Les piÃ¨ces sur mesure et les articles marquÃ©s 'Prix sur demande' font l'objet d'un devis personnalisÃ© selon vos dimensions, l'essence de bois, le tissu et les finitions choisis. Un devis Ã©crit confirme le prix exact, l'acompte et le dÃ©lai convenu avant le dÃ©but de la fabrication."
         },
         {
           "heading": "3. Bois massif naturel et travail artisanal",
-          "body": "Chaque meuble est façonné à la main à partir de bois véritable d'origine locale. Les légères variations de veinage, de teinte ou de texture sont des caractéristiques naturelles du bois massif qui rendent chaque pièce unique et ne constituent pas un défaut."
+          "body": "Chaque meuble est faÃ§onnÃ© Ã  la main Ã  partir de bois vÃ©ritable d'origine locale. Les lÃ©gÃ¨res variations de veinage, de teinte ou de texture sont des caractÃ©ristiques naturelles du bois massif qui rendent chaque piÃ¨ce unique et ne constituent pas un dÃ©faut."
         },
         {
-          "heading": "4. Délais de fabrication et livraison",
-          "body": "Les délais indiqués sur les fiches produits sont donnés à titre estimatif selon la charge de l'atelier. La date définitive, le retrait à l'atelier ou la livraison à Kigali et partout au Rwanda sont convenus lors de la confirmation de commande."
+          "heading": "4. DÃ©lais de fabrication et livraison",
+          "body": "Les dÃ©lais indiquÃ©s sur les fiches produits sont donnÃ©s Ã  titre estimatif selon la charge de l'atelier. La date dÃ©finitive, le retrait Ã  l'atelier ou la livraison Ã  Kigali et partout au Rwanda sont convenus lors de la confirmation de commande."
         },
         {
           "heading": "5. Services tiers et droit applicable",
-          "body": "Les liens vers WhatsApp ou Google Maps vous dirigent vers des services externes soumis à leurs propres conditions et politiques de confidentialité. Les présentes conditions sont régies par les lois de la République du Rwanda."
+          "body": "Les liens vers WhatsApp ou Google Maps vous dirigent vers des services externes soumis Ã  leurs propres conditions et politiques de confidentialitÃ©. Les prÃ©sentes conditions sont rÃ©gies par les lois de la RÃ©publique du Rwanda."
         }
       ]
     }

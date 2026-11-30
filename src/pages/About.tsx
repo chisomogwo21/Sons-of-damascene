@@ -57,7 +57,7 @@ export default function About() {
 
   return (
     <>
-      <SEO title={t('seo.about_title')} description={t('about.body1').slice(0, 160)} />
+      <SEO title={t('seo.about_title')} description={t('seo.about_desc')} canonical="/about" />
       <div className="pt-[112px] md:pt-[128px]">
         {/* Intro */}
         <section className="section-gap border-b border-[#E6DFCF]">

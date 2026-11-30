@@ -55,7 +55,7 @@ export default function Products() {
 
   return (
     <>
-      <SEO title={t('seo.products_title')} description={t('seo.products_desc')} />
+      <SEO title={t('seo.products_title')} description={t('seo.products_desc')} canonical="/products" />
       {/* Top spacing = header height + 48px (112px mobile, 128px desktop) */}
       <div className="pt-[112px] md:pt-[128px] pb-16">
         <div className="content-max">

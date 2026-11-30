@@ -1,4 +1,4 @@
-{
+﻿{
   "nav": {
     "about": "About",
     "products": "Products",
@@ -14,12 +14,12 @@
   },
   "home": {
     "intro_heading": "Furniture Born from Patience and Craft",
-    "intro_body1": "Sons of Damascene is a family-run workshop in Kigali, Rwanda. We design and build custom beds, tables, chairs, storage and one-of-a-kind pieces—each one made with locally sourced timber and finished by hand.",
+    "intro_body1": "Sons of Damascene is a family-run workshop in Kigali, Rwanda. We design and build custom beds, tables, chairs, storage and one-of-a-kind piecesâ€”each one made with locally sourced timber and finished by hand.",
     "intro_body2": "Every piece starts with a conversation. Tell us what you have in mind, and we will bring it to life.",
     "categories_heading": "Browse by Category",
     "collage_materials_heading": "Local Wood, Lasting Character",
     "collage_section_heading": "From our workshop",
-    "collage_materials_body": "We work with sustainably harvested timber from Rwandan forests—mahogany, eucalyptus, pine and rosewood—chosen for grain, durability and warmth. No veneers. No shortcuts.",
+    "collage_materials_body": "We work with sustainably harvested timber from Rwandan forestsâ€”mahogany, eucalyptus, pine and rosewoodâ€”chosen for grain, durability and warmth. No veneers. No shortcuts.",
     "collage_cta_heading": "Have a Piece in Mind?",
     "collage_cta_body": "Browse our collection for inspiration, then get in touch on WhatsApp to start your custom order.",
     "collage_cta_link": "Explore Products",
@@ -54,7 +54,7 @@
     "approach_heading": "An Approach Rooted in Patience",
     "approach_body": "Good furniture cannot be hurried. Our craftsman selects each board personally, checking grain and moisture before a single cut is made. The result is work that will still look beautiful decades from now.",
     "tools_heading": "Tools and Materials",
-    "tools_body": "Hand planes, chisels, mortise saws and draw knives sit alongside modern joinery tools. The combination gives us both precision and character. We finish with natural oils and waxes—nothing plastic, nothing synthetic.",
+    "tools_body": "Hand planes, chisels, mortise saws and draw knives sit alongside modern joinery tools. The combination gives us both precision and character. We finish with natural oils and waxesâ€”nothing plastic, nothing synthetic.",
     "link": "See the collection"
   },
   "products": {
@@ -64,7 +64,7 @@
     "empty": "New pieces coming soon.",
     "price_request": "Price on request",
     "sample_price": "Sample price",
-    "loading": "Loading products…"
+    "loading": "Loading productsâ€¦"
   },
   "product": {
     "category": "Category",
@@ -98,7 +98,7 @@
     "links_heading": "Pages",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
-    "copyright": "© 2025 Sons of Damascene. All rights reserved."
+    "copyright": "Â© 2025 Sons of Damascene. All rights reserved."
   },
   "lang": {
     "en": "English",
@@ -126,7 +126,7 @@
     "unpublish": "Unpublish",
     "feature": "Feature",
     "unfeature": "Remove feature",
-    "search": "Search…",
+    "search": "Searchâ€¦",
     "upload_images": "Upload images",
     "cover": "Cover",
     "set_cover": "Set as cover",
@@ -139,17 +139,20 @@
     "photo": "Photo coming soon"
   },
   "seo": {
-    "home_title": "Sons of Damascene – Handcrafted Furniture in Kigali, Rwanda",
+    "home_title": "Sons of Damascene â€“ Handcrafted Furniture in Kigali, Rwanda",
     "home_desc": "Custom beds, tables, chairs and storage handcrafted in Kigali, Rwanda. Browse our collection and enquire on WhatsApp.",
-    "products_title": "Products – Sons of Damascene",
+    "products_title": "Products â€“ Sons of Damascene",
     "products_desc": "Browse handcrafted wooden furniture made to order in Kigali, Rwanda.",
-    "about_title": "About – Sons of Damascene",
-    "craftsman_title": "Our Craftsman – Sons of Damascene",
-    "contact_title": "Contact – Sons of Damascene",
-    "privacy_title": "Privacy Policy – Sons of Damascene",
+    "about_title": "About â€“ Sons of Damascene",
+    "craftsman_title": "Our Craftsman â€“ Sons of Damascene",
+    "contact_title": "Contact â€“ Sons of Damascene",
+    "privacy_title": "Privacy Policy â€“ Sons of Damascene",
     "privacy_desc": "How Sons of Damascene handles contact inquiries and personal information.",
-    "terms_title": "Terms & Conditions – Sons of Damascene",
-    "terms_desc": "Terms of website use and custom handcrafted furniture orders at Sons of Damascene."
+    "terms_title": "Terms & Conditions â€“ Sons of Damascene",
+    "terms_desc": "Terms of website use and custom handcrafted furniture orders at Sons of Damascene.",
+    "about_desc": "Sons of Damascene was founded in Kigali to bring fine handcrafted wooden furniture to Rwanda. Every piece is built to last.",
+    "craftsman_desc": "Meet the craftsman behind Sons of Damascene — 15+ years shaping wood by hand in Kigali, Rwanda.",
+    "contact_desc": "Get in touch with Sons of Damascene to enquire about custom furniture, pricing or delivery in Kigali, Rwanda."
   },
   "legal": {
     "label": "Legal",

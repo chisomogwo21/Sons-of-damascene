@@ -58,7 +58,7 @@ export default function Contact() {
 
   return (
     <>
-      <SEO title={t('seo.contact_title')} description={t('contact.heading')} />
+      <SEO title={t('seo.contact_title')} description={t('seo.contact_desc')} canonical="/contact" />
       <div className="pt-[112px] md:pt-[128px]">
         <div className="content-max section-gap">
           <h1 className="section-heading font-display mb-10">{t('contact.heading')}</h1>

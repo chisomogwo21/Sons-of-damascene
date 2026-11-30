@@ -17,7 +17,7 @@ export default function Privacy() {
 
   return (
     <>
-      <SEO title={t('seo.privacy_title')} description={t('seo.privacy_desc')} />
+      <SEO title={t('seo.privacy_title')} description={t('seo.privacy_desc')} canonical="/privacy" />
       <div className="pt-[112px] md:pt-[128px]">
         <section className="section-gap">
           <div className="content-max max-w-3xl">

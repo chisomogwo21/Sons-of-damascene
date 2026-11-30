@@ -33,7 +33,7 @@ export default function Craftsman() {
 
   return (
     <>
-      <SEO title={t('seo.craftsman_title')} description={t('craftsman.intro').slice(0, 160)} />
+      <SEO title={t('seo.craftsman_title')} description={t('seo.craftsman_desc')} canonical="/craftsman" />
       <div className="pt-[112px] md:pt-[128px]">
         {/* Hero intro */}
         <section className="section-gap border-b border-[#E6DFCF]">

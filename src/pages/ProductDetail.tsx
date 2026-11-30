@@ -93,7 +93,23 @@ export default function ProductDetail() {
       <SEO
         title={`${name} – Sons of Damascene`}
         description={desc?.slice(0, 160) || t('seo.products_desc')}
+        canonical={`/products/${product.slug}`}
         ogImage={images[0]?.url}
+        schema={{
+          '@context': 'https://schema.org',
+          '@type': 'Product',
+          name,
+          description: desc || undefined,
+          image: images.map((img) => img.url),
+          brand: { '@type': 'Brand', name: 'Sons of Damascene' },
+          offers: {
+            '@type': 'Offer',
+            priceCurrency: product.currency || 'RWF',
+            price: product.price_amount ?? undefined,
+            availability: 'https://schema.org/InStock',
+            seller: { '@type': 'Organization', name: 'Sons of Damascene' },
+          },
+        }}
       />
       <div className="pt-[112px] md:pt-[128px]">
         <div className="content-max section-gap">

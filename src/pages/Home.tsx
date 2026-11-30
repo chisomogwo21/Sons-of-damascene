@@ -65,7 +65,7 @@ export default function Home() {
 
   return (
     <>
-      <SEO title={t('seo.home_title')} description={t('seo.home_desc')} />
+      <SEO title={t('seo.home_title')} description={t('seo.home_desc')} canonical="/" />
 
       {/* Hero */}
       <Hero
