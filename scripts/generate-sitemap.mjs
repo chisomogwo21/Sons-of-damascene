@@ -13,8 +13,10 @@ import { fileURLToPath } from 'node:url'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
 
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL
 const SITE_URL = (
-  process.env.VITE_SITE_URL || 'https://chisomogwo21.github.io/Sons-of-damascene'
+  process.env.VITE_SITE_URL ||
+  (vercelUrl ? `https://${vercelUrl}` : 'https://chisomogwo21.github.io/Sons-of-damascene')
 ).replace(/\/+$/, '')
 
 // Static routes — add new pages here
@@ -69,5 +71,12 @@ ${urls}
 
 const outPath = path.join(rootDir, 'public', 'sitemap.xml')
 fs.writeFileSync(outPath, xml, 'utf8')
-console.log(`[generate-sitemap] Written ${allRoutes.length} URLs to public/sitemap.xml`)
+console.log(`[generate-sitemap] Written ${allRoutes.length} URLs (${SITE_URL}) to public/sitemap.xml`)
+
+const distDir = path.join(rootDir, 'dist')
+if (fs.existsSync(distDir)) {
+  const distOutPath = path.join(distDir, 'sitemap.xml')
+  fs.writeFileSync(distOutPath, xml, 'utf8')
+  console.log(`[generate-sitemap] Written ${allRoutes.length} URLs (${SITE_URL}) to dist/sitemap.xml`)
+}
 

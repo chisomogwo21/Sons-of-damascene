@@ -3,8 +3,10 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL
 const SITE_URL = (
-  process.env.VITE_SITE_URL || 'https://chisomogwo21.github.io/Sons-of-damascene'
+  process.env.VITE_SITE_URL ||
+  (vercelUrl ? `https://${vercelUrl}` : 'https://chisomogwo21.github.io/Sons-of-damascene')
 ).replace(/\/+$/, '')
 
 export default defineConfig({
